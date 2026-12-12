@@ -1,12 +1,78 @@
 [
-  {"question": "voice agent là cái gì vậy", "expect": "Voice agent là gì?"},
-  {"question": "pipeline cascade hoạt động ra sao", "expect": "Pipeline cascade STT LLM TTS hoạt động như thế nào?"},
-  {"question": "STT là gì", "expect": "Speech-to-Text STT là gì?"},
-  {"question": "tổng hợp giọng nói text to speech", "expect": "Text-to-Speech TTS là gì?"},
-  {"question": "VAD dùng để làm gì", "expect": "VAD phát hiện giọng nói là gì?"},
-  {"question": "do tre cua voice agent", "expect": "Độ trễ latency trong voice agent là gì?"},
-  {"question": "cách giảm độ trễ cho bot", "expect": "Làm sao để giảm độ trễ?"},
-  {"question": "ngắt lời bot khi nó đang nói", "expect": "Barge-in hay ngắt lời là gì?"},
-  {"question": "giá vàng hôm nay bao nhiêu", "expect": null},
-  {"question": "thời tiết Hà Nội ngày mai", "expect": null}
+  {
+    "question": "shop mở cửa từ mấy giờ tới mấy giờ và showroom ở địa chỉ nào vậy",
+    "expect": "Thời gian mở cửa và địa chỉ showroom của TechStore ở đâu?"
+  },
+  {
+    "question": "đặt hàng online thì phí giao hàng tận nơi và thời gian nhận thế nào",
+    "expect": "TechStore có hỗ trợ giao hàng tận nơi không và phí giao hàng là bao nhiêu?"
+  },
+  {
+    "question": "laptop mới mua ở đây được bảo hành chính hãng trong bao lâu",
+    "expect": "Chính sách bảo hành laptop mới tại TechStore như thế nào?"
+  },
+  {
+    "question": "mới mua máy bị lỗi phần cứng thì quy định đổi trả trong bao nhiêu ngày",
+    "expect": "Quy định đổi trả sản phẩm lỗi trong bao nhiêu ngày?"
+  },
+  {
+    "question": "shop co ban laptop cu like new khong va che do bao hanh ra sao",
+    "expect": "TechStore có bán laptop cũ (Like New) không và bảo hành ra sao?"
+  },
+  {
+    "question": "mua tra gop thi can giay to gi va lai suat bao nhieu",
+    "expect": "Cửa hàng có hỗ trợ trả góp 0% lãi suất không?"
+  },
+  {
+    "question": "doi may cu lay may moi ben minh tro gia sao",
+    "expect": "TechStore có nhận thu cũ đổi mới (Trade-in) laptop không?"
+  },
+  {
+    "question": "mua laptop mới ở shop có được tặng kèm balo hay phụ kiện gì không",
+    "expect": "Khi mua laptop mới tại TechStore có được tặng kèm phụ kiện gì không?"
+  },
+  {
+    "question": "máy dùng lâu bị nóng mang qua vệ sinh và tra keo tản nhiệt mất bao nhiêu tiền",
+    "expect": "TechStore có dịch vụ vệ sinh laptop và tra keo tản nhiệt không?"
+  },
+  {
+    "question": "mình muốn nâng cấp thêm ram và ssd thì shop có làm lấy ngay không",
+    "expect": "Cửa hàng có hỗ trợ nâng cấp RAM và ổ cứng SSD lấy ngay không?"
+  },
+  {
+    "question": "ben minh co nhan thanh toan quet the hay chuyen khoan khong",
+    "expect": "TechStore chấp nhận những phương thức thanh toán nào?"
+  },
+  {
+    "question": "công ty mình cần xuất hóa đơn đỏ VAT thì làm thế nào",
+    "expect": "Làm thế nào để xuất hóa đơn đỏ (VAT) cho công ty khi mua hàng?"
+  },
+  {
+    "question": "sinh vien mua laptop co duoc giam gia them khong",
+    "expect": "TechStore có chương trình ưu đãi đặc biệt cho học sinh, sinh viên không?"
+  },
+  {
+    "question": "lỡ làm laptop bị rơi vỡ hoặc đổ nước vào thì có được bảo hành không",
+    "expect": "Nếu laptop bị rơi vỡ hoặc vào nước thì có được bảo hành không?"
+  },
+  {
+    "question": "so dien thoai tong dai ho tro ky thuat la gi",
+    "expect": "Số điện thoại hotline hỗ trợ kỹ thuật và khiếu nại của TechStore là gì?"
+  },
+  {
+    "question": "cách nấu phở bò gia truyền ngon tại nhà",
+    "expect": null
+  },
+  {
+    "question": "tỷ giá đô la mỹ hôm nay bao nhiêu tiền việt",
+    "expect": null
+  },
+  {
+    "question": "cho mình xin lịch thi đấu bóng đá ngoại hạng anh tối nay",
+    "expect": null
+  },
+  {
+    "question": "bên mình có bán điện thoại iphone 16 pro max không",
+    "expect": null
+  }
 ]
